@@ -6,7 +6,7 @@
 <!-- Live Animated Typing Motion Graphic -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=75&lines=AI+%2F+ML+Engineer+%7C+Final-Year+B.Tech+CSE+(AI+%26+ML);Architecting+Multi-Agent+LLMs%2C+Production+RAG+%26+FastAPI+Microservices;End-to-End+Deep+Learning%2C+NLP+%26+Scalable+Cloud+AI+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=45&lines=AI+%2F+ML+Engineer+%7C+Final-Year+B.Tech+CSE+(AI+%26+ML);Architecting+Multi-Agent+LLMs+%26+Production+RAG;End-to-End+Deep+Learning%2C+NLP+%26+FastAPI+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,7 +22,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Location-Nashik%2C%20India-06B6D4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://visitcount.itsvg.in/api?id=Varadsapkal19&icon=5&color=12" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Varadsapkal19&color=06B6D4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br/>
@@ -128,31 +128,28 @@ engineer:
 ## 📊 Live GitHub Analytics & Motion Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Varadsapkal19&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" height="175" alt="GitHub Stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Varadsapkal19&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varadsapkal19&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" height="165" alt="Top Languages" />
-  <img src="https://github-contributor-stats.vercel.app/api?username=Varadsapkal19&limit=5&theme=tokyonight&hide_border=true&combine_all_yearly_contributions=true" height="165" alt="Top Contributed Repos" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Varadsapkal19&theme=tokyonight" width="95%" alt="GitHub Profile Summary & Contribution Graph" />
 </div>
 
 <br/>
 
-<!-- Live Contribution Activity Wave Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Varadsapkal19&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Varadsapkal19&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Varadsapkal19&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Varadsapkal19&theme=tokyonight" height="175" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Varadsapkal19&theme=tokyonight" height="175" alt="Most Commit Language" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Varadsapkal19&theme=tokyonight&utcOffset=5.5" height="175" alt="Productive Time" />
 </div>
 
 <br/>
 
-### 🏆 GitHub Trophies & Dev Quote
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Varadsapkal19&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub Trophies" />
-</div>
-
-<br/>
+### 💬 Random Dev Quote
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
